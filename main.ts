@@ -10,6 +10,7 @@ basic.showIcon(IconNames.Happy)
 
 input.onButtonPressed(Button.A, function () {
     const temperature: number = input.temperature()
-    basic.showString(temperature + " C")
+    basic.clearScreen ()
+    basic.showString('The temperature is:' + temperature + " C.")
 
 })
